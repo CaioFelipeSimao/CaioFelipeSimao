@@ -7,7 +7,7 @@ The camera above runs on my own 3D scene engine. I build by directing Claude Cod
 
 **Head of AI at [bedrock educational](https://www.instagram.com/bedrockeduc/)** (edtech, Brazil): I cut the cost of our AI agent that makes 3D explainer videos for ITA and IME exam problems by 75%, from about US$ 6 to US$ 1.52 per video, using my own benchmark of 27 model and effort runs with blind quality reviews.
 
-- **[cena-explodida-3d](https://github.com/CaioFelipeSimao/cena-explodida-3d)**: an object comes apart into 3D parts as you scroll the page (Three.js + GSAP).
+- **[cena-explodida-3d](https://github.com/CaioFelipeSimao/cena-explodida-3d)**: an object comes apart into 3D parts as you scroll the page.
 - **[longbox](https://github.com/CaioFelipeSimao/longbox)**: my comic book library.
 
 [LinkedIn](https://www.linkedin.com/in/caiofelipesimao/) · [simaocaiofelipe@gmail.com](mailto:simaocaiofelipe@gmail.com)
