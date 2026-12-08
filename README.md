@@ -3,9 +3,9 @@
   <img src="imagens/cabecalho-claro.webp" alt="Caio Simão, engineering student at ITA, Brazil. A 3D Nikon F camera takes itself apart into 58 parts and turns into a technical drawing." width="100%">
 </picture>
 
-The camera above runs on my own 3D scene engine. I build by directing Claude Code.
+Engineering student at ITA (Brazil). The camera above runs on my own 3D scene engine ([live demo](https://caiofelipesimao.github.io/cena-explodida-3d/)). I build by directing Claude Code.
 
-**Head of AI at [bedrock educational](https://www.instagram.com/bedrockeduc/)** (edtech, Brazil): I cut the cost of our AI agent that makes 3D explainer videos for ITA and IME exam problems by 75%, from about US$ 6 to US$ 1.52 per video, using my own benchmark of 27 model and effort runs with blind quality reviews.
+**Head of AI at [bedrock educational](https://www.instagram.com/bedrockeduc/)** (edtech, Brazil): I cut the cost of our AI agent that makes 3D explainer videos for ITA and IME exam problems by 75%, from about US$ 6 to US$ 1.52 per video, using my own benchmark of 27 model and effort runs with blind quality reviews ([case study](https://github.com/CaioFelipeSimao/ai-agent-cost-benchmark)).
 
 - **[cena-explodida-3d](https://github.com/CaioFelipeSimao/cena-explodida-3d)**: an object comes apart into 3D parts as you scroll the page.
 - **[longbox](https://github.com/CaioFelipeSimao/longbox)**: my comic book library.
